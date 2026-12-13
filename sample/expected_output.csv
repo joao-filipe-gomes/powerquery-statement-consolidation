@@ -1,11 +1,11 @@
 Portfolio,Portfolio ID,Instrument,Instrument ID,Instrument Type,Type,Date,Amount,Units,Cash Account,Currency,Comments,Other Units,Other Cash Account,Other Currency,Fee
-Example Family Portfolio,9000001,Cash USD,7000002,Currency,Interest Income,2026-03-31,4.1,,Cash USD,USD,31.12.25-31.03.26,,,,0
-Example Family Portfolio,9000001,To Check,To Check,To Check,Sell,2026-03-31,50000,To Check,Cash EUR,EUR,Redemption Contoso Bank 5.75% Sub 20 Dec 27,,,,0
-Example Family Portfolio,9000001,Cash EUR,7000001,Currency,Account Fee,2026-03-20,85,,Cash EUR,EUR,All-In-One Fee: 000123 MANAGED,,,,0
-Example Family Portfolio,9000001,Contoso Energy Inc,5000002,Equity,Dividend,2026-03-18,12,,Cash USD,USD,Dividend Cash Contoso Energy Inc,,,,0
-Example Family Portfolio,9000001,Contoso Energy Inc,5000002,Equity,Buy,2026-03-13,5200,20.0,Cash USD,USD,20 Share - Ordinary Contoso Energy Inc,,,,0
-Example Family Portfolio,9000001,Cash EUR,7000001,Currency,Foreign Exchange,2026-03-12,5000,5000,Cash EUR,EUR,"FX Spot: USD 5,400.00 (EUR/USD 1.080000)",5400,Cash USD,USD,0
-Example Family Portfolio,9000001,Cash USD,7000002,Currency,Foreign Exchange,2026-03-12,5000,5000,Cash USD,USD,"FX Spot: EUR -5,000.00 (EUR/USD 1.080000)",DELETE,DELETE,DELETE,0
-Example Family Portfolio,9000001,Litware Capital 4% 2030,5000003,Bond,Dividend,2026-03-10,400,,Cash EUR,EUR,Interest 4% Litware Capital Senior 15 Mar 30,,,,0
-Example Family Portfolio,9000001,Northwind Plc,5000001,Equity,Dividend,2026-03-05,18.5,,Cash EUR,EUR,Dividend Cash Northwind Plc,,,,0
-Example Family Portfolio,9000001,Northwind Plc,5000001,Equity,Buy,2026-03-03,1250,10.0,Cash EUR,EUR,10 Share - Ordinary Northwind Plc,,,,0
+Example Portfolio,9000001,Cash USD,7000002,Currency,Interest Income,2026-03-31,4.1,,Cash USD,USD,31.12.25-31.03.26,,,,0
+Example Portfolio,9000001,To Check,To Check,To Check,Sell,2026-03-31,50000,To Check,Cash EUR,EUR,Redemption Contoso Bank 5.75% Sub 20 Dec 27,,,,0
+Example Portfolio,9000001,Cash EUR,7000001,Currency,Account Fee,2026-03-20,85,,Cash EUR,EUR,All-In-One Fee: 000123 MANAGED,,,,0
+Example Portfolio,9000001,Contoso Energy Inc,5000002,Equity,Dividend,2026-03-18,12,,Cash USD,USD,Dividend Cash Contoso Energy Inc,,,,0
+Example Portfolio,9000001,Contoso Energy Inc,5000002,Equity,Buy,2026-03-13,5200,20.0,Cash USD,USD,20 Share - Ordinary Contoso Energy Inc,,,,0
+Example Portfolio,9000001,Cash EUR,7000001,Currency,Foreign Exchange,2026-03-12,5000,5000,Cash EUR,EUR,"FX Spot: USD 5,400.00 (EUR/USD 1.080000)",5400,Cash USD,USD,0
+Example Portfolio,9000001,Cash USD,7000002,Currency,Foreign Exchange,2026-03-12,5000,5000,Cash USD,USD,"FX Spot: EUR -5,000.00 (EUR/USD 1.080000)",DELETE,DELETE,DELETE,0
+Example Portfolio,9000001,Litware Capital 4% 2030,5000003,Bond,Dividend,2026-03-10,400,,Cash EUR,EUR,Interest 4% Litware Capital Senior 15 Mar 30,,,,0
+Example Portfolio,9000001,Northwind Plc,5000001,Equity,Dividend,2026-03-05,18.5,,Cash EUR,EUR,Dividend Cash Northwind Plc,,,,0
+Example Portfolio,9000001,Northwind Plc,5000001,Equity,Buy,2026-03-03,1250,10.0,Cash EUR,EUR,10 Share - Ordinary Northwind Plc,,,,0
