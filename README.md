@@ -2,6 +2,8 @@
 
 Turn a folder of bank or custodian statements (one `.xlsx` per currency) into a clean, import-ready transaction table, with no manual typing and no guessed values.
 
+> **What this shows:** A repeatable ETL pattern in Power Query: many statement files in, one clean table out, with control totals so nothing is lost or guessed.
+
 Everything in this repository is **fictional**: invented issuers, identifiers, amounts and account names.
 
 ## What it does
