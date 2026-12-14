@@ -1,4 +1,4 @@
-# Power Query: multi-currency statement consolidation
+<img src="assets/banner.png" alt="Power Query Statement Consolidation" width="100%">
 
 Turn a folder of bank or custodian statements (one `.xlsx` per currency) into a clean, import-ready transaction table, with no manual typing and no guessed values.
 
